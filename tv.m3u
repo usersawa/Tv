@@ -35,7 +35,7 @@ https://m.youtube.com/@AlekhbariahSY/live
 
 
 
-#EXTINF:-0 tvg-id=""tvg-logo="http://91.208.162.66/syrian-satellite-channel-sy.png" ,ANA SYRIA TV
+#EXTINF:-0 tvg-id=""tvg-logo="https://x.com/anasooria/photo" ,ANA SYRIA TV
 http://a.norzro.cfd/live/8667593288/2505245402/850650.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="SY| SYRIA SATELLITE TV" tvg-logo="https://halabtodaytv.net/wp-content/uploads/2021/01/logo-موقع.png" group-title="ARABIC | OTT",SY| حلب اليومTV
@@ -293,11 +293,11 @@ http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/409591.m3u8
 #EXTINF:-1,195281 kana1
 http://psn.bizertybizerty.dad/live/8465789465/g1w5hat/195281.m3u8
 #EXTINF:-1,321max
-http://psn.bizertybizerty.dad/live/Bajda-soufiane/a4cWndESbD/321.m3u8
+http://psn.bizertybizerty.dad/live/Bajda-soufiane/a4cWndESbD/321.ts
 #EXTINF:-1,2256mbc vanity
-http://psn.bizertybizerty.dad/live/Bajda-soufiane/a4cWndESbD/2256.m3u8
+http://psn.bizertybizerty.dad/live/Bajda-soufiane/a4cWndESbD/2256.ts
 #EXTINF:-1,7066 osn Premiere 
-http://psn.bizertybizerty.dad/live/Bajda-soufiane/a4cWndESbD/7066.m3u8
+http://psn.bizertybizerty.dad/live/Bajda-soufiane/a4cWndESbD/7066.ts
 
 #EXTINF:-1,2769 osn action 
 http://psn.bizertybizerty.dad/live/Bajda-soufiane/a4cWndESbD/2769.ts
@@ -317,18 +317,18 @@ http://psn.bizertybizerty.dad/live/Bajda-soufiane/a4cWndESbD/7054.m3u8
 
 
 #EXTINF:-1,7113 fan
-http://psn.bizertybizerty.dad/live/Bajda-soufiane/a4cWndESbD/7113.m3u8
+http://psn.bizertybizerty.dad/live/Bajda-soufiane/a4cWndESbD/7113.ts
 #EXTINF:-1,2254
 http://psn.bizertybizerty.dad/live/Bajda-soufiane/a4cWndESbD/2254.m3u8
 #EXTINF:-1,7076
 http://psn.bizertybizerty.dad/live/Bajda-soufiane/a4cWndESbD/7076.m3u8
 #EXTINF:-1,69350 Premiere 
-http://psn.bizertybizerty.dad/live/Bajda-soufiane/a4cWndESbD/69350.m3u8
+http://psn.bizertybizerty.dad/live/Bajda-soufiane/a4cWndESbD/69350.ts
 
 #EXTINF:-1,43852 bien Family 
-http://psn.bizertybizerty.dad/live/Bajda-soufiane/a4cWndESbD/43852.m3u8
+http://psn.bizertybizerty.dad/live/Bajda-soufiane/a4cWndESbD/43852.ts
 #EXTINF:-1,3304 rt2hd
-http://psn.bizertybizerty.dad/live/8465789465/g1w5hat/3304.m3u8
+http://psn.bizertybizerty.dad/live/8465789465/g1w5hat/3304.ts
 #EXTINF:-1,91294
 http://psn.bizertybizerty.dad/live/8465789465/g1w5hat/91294.m3u8
 #EXTINF:-1,146
@@ -338,7 +338,7 @@ http://psn.bizertybizerty.dad/live/8465789465/g1w5hat/142.m3u8
 #EXTINF:-1,91313
 http://psn.bizertybizerty.dad/live/8465789465/g1w5hat/91313.m3u8
 #EXTINF:-1,151Sat
-http://psn.bizertybizerty.dad/live/8465789465/g1w5hat/151.m3u8
+http://psn.bizertybizerty.dad/live/8465789465/g1w5hat/151.ts
 #EXTINF:-1,92232 wv
 http://psn.bizertybizerty.dad/live/8465789465/g1w5hat/92232.ts
 #EXTINF:-1,1608 WV 
