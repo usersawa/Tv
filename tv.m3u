@@ -952,6 +952,45 @@ https://blc2cr.linkip.org/live/90159_.m3u8
 #EXTINF:-1,Starz Horror 90160
 https://blc2cr.linkip.org/live/90160_.m3u8
 
+
+
+#EXTINF:-1 tvg-id="uk.Sky Cinema Action HD" tvg-name="DE| SKY CINEMA ACTION HD" tvg-logo="http://103.176.90.154/picons/logos/GERMANY/SKYCINEMAACTION.png" group-title="Germany",DE| SKY CINEMA ACTION HD
+http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=411359&extension=ts&play_token=MgMCvpK1wY
+#EXTINF:-1 tvg-id="uk.Sky Cinema Action HD" tvg-name="DE| SKY CINEMA ACTION FHD" tvg-logo="http://103.176.90.154/picons/logos/GERMANY/SKYCINEMAACTION.png" group-title="Germany",DE| SKY CINEMA ACTION FHD
+http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=411508&extension=ts&play_token=bUih8gb4l8
+#EXTINF:-1 tvg-id="uk.Sky Cinema Action HD" tvg-name="DE| SKY CINEMA ACTION FHD*" tvg-logo="http://103.176.90.154/picons/logos/GERMANY/SKYCINEMAACTION.png" group-title="Germany",DE| SKY CINEMA ACTION FHD*
+http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=411507&extension=ts&play_token=8o5h9yT5aR
+#EXTINF:-1 tvg-id="SkyCinemaFamily.de" tvg-name="DE| SKY CINEMA FAMILY HD" tvg-logo="http://103.176.90.154/picons/logos/GERMANY/SKYCINEMAFAMILY.png" group-title="Germany",DE| SKY CINEMA FAMILY HD
+http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=411358&extension=ts&play_token=huBeATcxyK
+#EXTINF:-1 tvg-id="SkyCinemaFamily.de" tvg-name="DE| SKY CINEMA FAMILY FHD" tvg-logo="http://103.176.90.154/picons/logos/GERMANY/SKYCINEMAFAMILY.png" group-title="Germany",DE| SKY CINEMA FAMILY FHD
+http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=411506&extension=ts&play_token=nPeh1mbXLT
+#EXTINF:-1 tvg-id="SkyCinemaFamily.de" tvg-name="DE| SKY CINEMA FAMILY FHD*" tvg-logo="http://103.176.90.154/picons/logos/GERMANY/SKYCINEMAFAMILY.png" group-title="Germany",DE| SKY CINEMA FAMILY FHD*
+http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=411505&extension=ts&play_token=OaEPTZ5dVy
+#EXTINF:-1 tvg-id="SkyCinemaBestOf.de" tvg-name="DE| SKY HIGHLIGHT HD" tvg-logo="http://103.176.90.154/picons/logos/GERMANY/SKYCINEMAHIGHLIGHT.png" group-title="Germany",DE| SKY HIGHLIGHT HD
+http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=411357&extension=ts&play_token=kRHhdAIBFc
+#EXTINF:-1 tvg-id="SkyCinemaBestOf.de" tvg-name="DE| SKY HIGHLIGHT FHD*" tvg-logo="http://103.176.90.154/picons/logos/GERMANY/SKYCINEMAHIGHLIGHT.png" group-title="Germany",DE| SKY HIGHLIGHT FHD*
+http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=411502&extension=ts&play_token=7hOlrRdpSd
+#EXTINF:-1 tvg-id="SkyCinemaBestOf.de" tvg-name="DE| SKY CINEMA HIGHLIGHT FHD" tvg-logo="http://103.176.90.154/picons/logos/GERMANY/SKYCINEMAHIGHLIGHT.png" group-title="Germany",DE| SKY CINEMA HIGHLIGHT FHD
+http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=411503&extension=ts&play_token=LL8eojfflb
+#EXTINF:-1 tvg-id="SkyCinemaSpecial.de" tvg-name="DE| SKY CINEMA SPECIAL HD" tvg-logo="http://103.176.90.154/picons/logos/GERMANY/SKYCINEMASPECIAL.png" group-title="Germany",DE| SKY CINEMA SPECIAL HD
+http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=411356&extension=ts&play_token=A6az5cYMJo
+#EXTINF:-1 tvg-id="SkyCinemaSpecial.de" tvg-name="DE| SKY CINEMA SPECIAL FHD" tvg-logo="http://103.176.90.154/picons/logos/GERMANY/SKYCINEMASPECIAL.png" group-title="Germany",DE| SKY CINEMA SPECIAL FHD
+http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=411501&extension=ts&play_token=yD4xKyXeZN
+#EXTINF:-1 tvg-id="SkyCinemaSpecial.de" tvg-name="DE| SKY CINEMA SPECIAL FHD" tvg-logo="http://103.176.90.154/picons/logos/GERMANY/SKYCINEMASPECIAL.png" group-title="Germany",DE| SKY CINEMA SPECIAL FHD
+http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=411504&extension=ts&play_token=L5KQSm6Zhb
+#EXTINF:-1 tvg-id="SkyCinemaClassics.de" tvg-name="DE| SKY CINEMA CLASSICS" tvg-logo="http://103.176.90.154/picons/logos/GERMANY/SKYCINEMACLASSICS.png" group-title="Germany",DE| SKY CINEMA CLASSICS
+http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=411346&extension=ts&play_token=KWb4h9UzVN
+#EXTINF:-1 tvg-id="SkyCinemaThriller.de" tvg-name="DE| SKY CINEMA THRILLER HD" tvg-logo="http://103.176.90.154/picons/logos/GERMANY/SKYCINEMATHRILLER.png" group-title="Germany",DE| SKY CINEMA THRILLER HD
+http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=411353&extension=ts&play_token=GpHxiJ3Uc4
+#EXTINF:-1 tvg-id="SkyCinemaThriller.de" tvg-name="DE| SKY CINEMA THRILLER FHD" tvg-logo="http://103.176.90.154/picons/logos/GERMANY/SKYCINEMAPREMIEREN.png" group-title="Germany",DE| SKY CINEMA THRILLER FHD
+http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=411493&extension=ts&play_token=T3uBmhrmw4
+#EXTINF:-1 tvg-id="SkyCinemaPremieren.de" tvg-name="DE| SKY CINEMA PREMIEREN HD" tvg-logo="http://103.176.90.154/picons/logos/GERMANY/SKYCINEMAPREMIEREN.png" group-title="Germany",DE| SKY CINEMA PREMIEREN HD
+http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=411355&extension=ts&play_token=RfpdnLBY1M
+#EXTINF:-1 tvg-id="SkyCinemaPremieren.de" tvg-name="DE| SKY CINEMA PREMIEREN FHD" tvg-logo="http://103.176.90.154/picons/logos/GERMANY/SKYCINEMAPREMIEREN.png" group-title="Germany",DE| SKY CINEMA PREMIEREN FHD
+http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=411500&extension=ts&play_token=hPjhzNzYdS
+
+
+
 #EXTINF:-1 tvg-id="ycn-001" tvg-name="قناة 001",قناة 001
 http://ar.ycncdn.online/live/001/index.m3u8
 #EXTINF:-1 tvg-id="ycn-002" tvg-name="قناة  002",قناة الجزائر  3
