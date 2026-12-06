@@ -956,6 +956,7 @@ https://blc2cr.linkip.org/live/90160_.m3u8
 
 #EXTINF:-1 tvg-id="uk.Sky Cinema Action HD" tvg-name="DE| SKY CINEMA ACTION HD" tvg-logo="http://103.176.90.154/picons/logos/GERMANY/SKYCINEMAACTION.png" group-title="Germany",DE| SKY CINEMA ACTION HD
 http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=411359&extension=ts&play_token=MgMCvpK1wY
+
 #EXTINF:-1 tvg-id="uk.Sky Cinema Action HD" tvg-name="DE| SKY CINEMA ACTION FHD" tvg-logo="http://103.176.90.154/picons/logos/GERMANY/SKYCINEMAACTION.png" group-title="Germany",DE| SKY CINEMA ACTION FHD
 http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=411508&extension=ts&play_token=bUih8gb4l8
 #EXTINF:-1 tvg-id="uk.Sky Cinema Action HD" tvg-name="DE| SKY CINEMA ACTION FHD*" tvg-logo="http://103.176.90.154/picons/logos/GERMANY/SKYCINEMAACTION.png" group-title="Germany",DE| SKY CINEMA ACTION FHD*
