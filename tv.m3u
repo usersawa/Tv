@@ -132,33 +132,7 @@ https://www.giniko.com/xml/secure/plist.php?ch=612
 #EXTINF:-1 tvg-id="" tvg-logo="h" ,Abu Dhabi TV
 https://www.giniko.com/xml/secure/plist.php?ch=1075
 
-#EXTINF:-1 tvg-id="" tvg-logo="." ,1 الفجر
-http://sts.mydroon.com:80/9127491274/QDXDbuLzFDYaYbD/70414
 
-#EXTINF:-1 tvg-id=""EXTINF:-1 tvg-id="sky1.de" tvg-name="DE┃ SKY ONE HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_259b0e766ab6e38e.png" group-title="DE",DE┃ SKY ONE HD
-http://mag.max-cdn.com:80/play/live.php?mac=00:1A:79:AB:C6:E9&stream=386&extension=ts&play_token=f5YdxVpmYv
-#EXTINF:-1 tvg-id="skycinemapremieren.de" tvg-name="DE┃ SKY CINEMA PREMIEREN HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_26d2cbf45b0a1a81.png" group-title="DE",DE┃ SKY CINEMA PREMIEREN HD
-http://mag.max-cdn.com:80/play/live.php?mac=00:1A:79:AB:C6:E9&stream=385&extension=ts&play_token=yKCgVjlKwj
-#EXTINF:-1 tvg-id="skycinemaaction.de" tvg-name="DE┃ SKY CINEMA ACTION HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_26d2cbf45b0a1a81.png" group-title="DE",DE┃ SKY CINEMA ACTION HD
-http://mag.max-cdn.com:80/play/live.php?mac=00:1A:79:AB:C6:E9&stream=3385&extension=ts&play_token=QUpy9jkmZC
-#EXTINF:-1 tvg-id="skycinemaspecialhd.de" tvg-name="DE┃ SKY CINEMA HIGHLIGHT HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_26d2cbf45b0a1a81.png" group-title="DE",DE┃ SKY CINEMA HIGHLIGHT HD
-http://mag.max-cdn.com:80/play/live.php?mac=00:1A:79:AB:C6:E9&stream=380&extension=ts&play_token=xlJjV3QZEF
-#EXTINF:-1 tvg-id="skycinemafamily.de" tvg-name="DE┃ SKY CINEMA FAMILY HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_26d2cbf45b0a1a81.png" group-title="DE",DE┃ SKY CINEMA FAMILY HD
-http://mag.max-cdn.com:80/play/live.php?mac=00:1A:79:AB:C6:E9&stream=378&extension=ts&play_token=zj3VDsyftX
-#EXTINF:-1 tvg-id="skycinemaclassics.de" tvg-name="DE┃ SKY CINEMA CLASSICS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_26d2cbf45b0a1a81.png" group-title="DE",DE┃ SKY CINEMA CLASSICS HD
-http://mag.max-cdn.com:80/play/live.php?mac=00:1A:79:AB:C6:E9&stream=379&extension=ts&play_token=XGqGXY7KkP
-#EXTINF:-1 tvg-id="skyatlantic.de" tvg-name="DE┃ SKY ATLANTIC HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b89ae5430ea334b5.png" group-title="DE",DE┃ SKY ATLANTIC HD
-http://mag.max-cdn.com:80/play/live.php?mac=00:1A:79:AB:C6:E9&stream=376&extension=ts&play_token=7ClSqbVm1w
-#EXTINF:-1 tvg-id="skykrimi.de" tvg-name="DE┃ SKY KRIMI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d03f9a6e64dd2587.png" group-title="DE",DE┃ SKY KRIMI HD
-http://mag.max-cdn.com:80/play/live.php?mac=00:1A:79:AB:C6:E9&stream=374&extension=ts&play_token=XksS2QT9mf
-#EXTINF:-1 tvg-id="fox.de" tvg-name="DE┃ SKY SCI-FI HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7a91fef577afc137.png" group-title="DE",DE┃ SKY SCI-FI HD
-http://mag.max-cdn.com:80/play/live.php?mac=00:1A:79:AB:C6:E9&stream=375&extension=ts&play_token=QZVa1y43W4
- tvg-logo="." ,3 الفجر
-http://sts.mydroon.com:80/9127491274/QDXDbuLzFDYaYbD/148174
-#EXTINF:-1 tvg-id="" tvg-logo="." ,4 الفجر
-http://sts.mydroon.com:80/9127491274/QDXDbuLzFDYaYbD/148178
-#EXTINF:-1 tvg-id="" tvg-logo="." ,5 الفجر
-http://sts.mydroon.com:80/9127491274/QDXDbuLzFDYaYbD/148175
 #EXTINF:-1 tvg-id="" tvg-logo="http://tv.alfajertv.com/assets/images/logo.png" ,fajer1
 #EXTVLCOPT:http-referrer=https://tv.alfajertv.com
 https://tv.alfajertv.com/ch1
@@ -209,7 +183,7 @@ https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
 #EXTINF:-1 tvg-id="MBC1.ae" tvg-logo="https://mbc-lite-strapi-s3.s3.me-south-1.amazonaws.com/svg_mbc_1_0bf58055e9.svg" ,MBC1
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8?aws.manifestfilter=video_height:144-576;video_codec:H264&video_height=144-576&video_codec=H264
 #EXTINF:-1 tvg-id="MBC 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/MBC2_Logo.svg/874px-MBC2_Logo.svg.png" ,MBC 2
-http://clearhd.club:8080/muratasn68/asan6868/1092115
+http://195.128.27.253:2095/live/4116039046/6281134156/1416344.m3u8
 
 #EXTINF:-1 tvg-id="MBC 4 HD+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/MBC_4_TV_Channel_Logo.png/1200px-MBC_4_TV_Channel_Logo.png" ,MBC 4
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
@@ -220,7 +194,7 @@ http://185.9.2.18/chid_378/index.m3u8
 #EXTINF:-1 tvg-id="MBCMax.ae" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/MBC_Max_Logo.svg/1000px-MBC_Max_Logo.svg.png" ,MBC MAX
 http://185.9.2.18/chid_379/mono.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i0.wp.com/ksalogo.com/wp-content/uploads/2025/01/MBC-Variety.png" ,MBC VARIETY
-http://clearhd.club:8080/muratasn68/asan6868/1092092
+http://195.128.27.253:2095/live/4116039046/6281134156/2156983.m3u8
 
 #EXTINF:-1 tvg-id="MBCDramaHD.us" tvg-logo="https://shahid.mbc.net/mediaObject/7ccc7980-2151-441f-b862-494961bcf2d9?height=auto&width=288&croppingPoint=&version=1&type=webp" ,MBC DRAMA
 https://shls-live-enc.edgenextcdn.net/out/v1/b0b3a0e6750d4408bb86d703d5feffd1/index_21.m3u8
@@ -235,54 +209,9 @@ https://www.elahmad.com/tv/mobiletv/glarb.php?id=mbc_variety
 
 
 
-#EXTINF:-1 tvg-id="" tvg-name="##### MBC/ROTANA #####" tvg-logo="" group-title="MBC/ROTANA",##### MBC/ROTANA #####
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=812535&extension=ts&play_token=i9DBJFnAwj
-#EXTINF:-1 tvg-id="" tvg-name="AR| STC TV HD" tvg-logo="http://picons.cmshulk.com/picons/1371304.png" group-title="MBC/ROTANA",AR| STC TV HD
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=1371304&extension=ts&play_token=ylrL1vOnZK
-#EXTINF:-1 tvg-id="MBC1En.ae" tvg-name="AR| MBC 1" tvg-logo="http://picons.cmshulk.com/picons/7747.png" group-title="MBC/ROTANA",AR| MBC 1
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=7747&extension=ts&play_token=D1nTjKxQ0K
-#EXTINF:-1 tvg-id="MBC2.ae" tvg-name="AR| MBC 2" tvg-logo="http://picons.cmshulk.com/picons/7746.png" group-title="MBC/ROTANA",AR| MBC 2
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=7746&extension=ts&play_token=6BsN55BBM8
-#EXTINF:-1 tvg-id="MBC3En.ae" tvg-name="AR| MBC 3" tvg-logo="http://picons.cmshulk.com/picons/7745.png" group-title="MBC/ROTANA",AR| MBC 3
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=7745&extension=ts&play_token=7fwoLVCZZp
-#EXTINF:-1 tvg-id="MBC4.sa" tvg-name="AR| MBC 4" tvg-logo="http://picons.cmshulk.com/picons/7744.png" group-title="MBC/ROTANA",AR| MBC 4
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=7744&extension=ts&play_token=WiUVVetHMx
-#EXTINF:-1 tvg-id="" tvg-name="AR| MBC 5" tvg-logo="http://picons.cmshulk.com/picons/90929.png" group-title="MBC/ROTANA",AR| MBC 5
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=90929&extension=ts&play_token=K3o1Q7SIpo
-#EXTINF:-1 tvg-id="MBCActionEn.sa" tvg-name="AR| MBC ACTION" tvg-logo="http://picons.cmshulk.com/picons/7743.png" group-title="MBC/ROTANA",AR| MBC ACTION
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=7743&extension=ts&play_token=PMLSwJ6yWo
-#EXTINF:-1 tvg-id="MBCBollywood.sa" tvg-name="AR| MBC BOLLYWOOD" tvg-logo="http://picons.cmshulk.com/picons/7742.png" group-title="MBC/ROTANA",AR| MBC BOLLYWOOD
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=7742&extension=ts&play_token=4ee2cnF7Ey
-#EXTINF:-1 tvg-id="MBCDramaPlus.ae" tvg-name="AR| MBC DRAMA+ FHD" tvg-logo="http://103.176.90.118/picons/logos/AFRICA/MBC-DRAMA-PLUS.png" group-title="MBC/ROTANA",AR| MBC DRAMA+ FHD
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=437399&extension=ts&play_token=PRJqL6AW1g
-#EXTINF:-1 tvg-id="MBCDramaEn.ae" tvg-name="AR| MBC DRAMA" tvg-logo="http://103.176.90.118/picons/logos/AFRICA/MBC-DRAMA.png" group-title="MBC/ROTANA",AR| MBC DRAMA
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=7741&extension=ts&play_token=6lXSfT3pvI
-#EXTINF:-1 tvg-id="" tvg-name="AR| MBC DRAMA SD" tvg-logo="http://103.176.90.118/picons/logos/AFRICA/MBC-DRAMA.png" group-title="MBC/ROTANA",AR| MBC DRAMA SD
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=880188&extension=ts&play_token=eb7xRMSEeR
-#EXTINF:-1 tvg-id="MbcMasr.eg" tvg-name="AR| MBC MASR" tvg-logo="http://picons.cmshulk.com/picons/7740.png" group-title="MBC/ROTANA",AR| MBC MASR
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=7740&extension=ts&play_token=diT303WF1M
-#EXTINF:-1 tvg-id="MBCMasrEn.eg" tvg-name="AR| MBC MASR 2" tvg-logo="http://picons.cmshulk.com/picons/7739.png" group-title="MBC/ROTANA",AR| MBC MASR 2
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=7739&extension=ts&play_token=pQ0IhG78hS
-#EXTINF:-1 tvg-id="MBCMaxEn.ae" tvg-name="AR| MBC MAX" tvg-logo="http://picons.cmshulk.com/picons/7738.png" group-title="MBC/ROTANA",AR| MBC MAX
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=7738&extension=ts&play_token=YSVyYV7NaU
-#EXTINF:-1 tvg-id="MBCIraq.iq" tvg-name="AR| MBC IRAQ FHD" tvg-logo="http://picons.cmshulk.com/picons/47859.png" group-title="MBC/ROTANA",AR| MBC IRAQ FHD
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=47859&extension=ts&play_token=uYJ3mEVL4Z
-#EXTINF:-1 tvg-id="" tvg-name="AR| MBC VARIETY PLUS FHD" tvg-logo="http://picons.cmshulk.com/picons/529523.png" group-title="MBC/ROTANA",AR| MBC VARIETY PLUS FHD
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=529523&extension=ts&play_token=NqjhoguvIJ
-#EXTINF:-1 tvg-id="" tvg-name="AR| MBC DOCUMENTARY 4K" tvg-logo="http://picons.cmshulk.com/picons/1543653.png" group-title="MBC/ROTANA",AR| MBC DOCUMENTARY 4K
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=1543653&extension=ts&play_token=2EFgscerIV
-#EXTINF:-1 tvg-id="" tvg-name="AR| MBC ZOOM" tvg-logo="http://picons.cmshulk.com/picons/1765957.png" group-title="MBC/ROTANA",AR| MBC ZOOM
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=1765957&extension=ts&play_token=Y3XMGQqY0n
-#EXTINF:-1 tvg-id="" tvg-name="AR| MBC PLUS" tvg-logo="http://picons.cmshulk.com/picons/1765956.png" group-title="MBC/ROTANA",AR| MBC PLUS
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=1765956&extension=ts&play_token=oKSGaTDwm6
-#EXTINF:-1 tvg-id="" tvg-name="AR| MBC NINE" tvg-logo="http://picons.cmshulk.com/picons/1765955.png" group-title="MBC/ROTANA",AR| MBC NINE
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=1765955&extension=ts&play_token=uf0zoZNvX0
-#EXTINF:-1 tvg-id="" tvg-name="AR| MBC MOVIES" tvg-logo="http://picons.cmshulk.com/picons/1765954.png" group-title="MBC/ROTANA",AR| MBC MOVIES
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=1765954&extension=ts&play_token=0wq7OTIoaN
-#EXTINF:-1 tvg-id="" tvg-name="AR| MBC GEOGRAPHIC" tvg-logo="https://logo.protv.cc/piconsnew/mbc.png" group-title="MBC/ROTANA",AR| MBC GEOGRAPHIC
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=1765953&extension=ts&play_token=aWzuJzoZmo
-#EXTINF:-1 tvg-id="" tvg-name="AR| MBC ANAKEED 4K" tvg-logo="http://picons.cmshulk.com/picons/1543652.png" group-title="MBC/ROTANA",AR| MBC ANAKEED 4K
-http://troublesupport.my.to:80/play/live.php?mac=00:1A:79:AD:CC:AF&stream=1543652&extension=ts&play_token=5uIkQ6valM
+
+
+
 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://media0087.elcinema.com/tvguide/1373_1.png" ,MixONE
