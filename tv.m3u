@@ -47,7 +47,7 @@ https://www.elahmad.com/tv/alikhbariya-syria.php
 #EXTINF:-1 tvg-id="" tvg-logo="https://b1681013.smushcdn.com/1681013/wp-content/uploads/2025/10/cropped-cropped-logo-1-300x300.png" ,قناة اليوم 
 https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/071/radio-damascus-rdyw-dmshq.1bc8e9dc.png" ,Damascus tv
-https://radiodamascus.ortas.live/RDimshq/RDimshqLive/playlist.m3u8
+https://usher.ttvnw.net/api/channel/hls/misk_media.m3u8?acmb=eyJBcHBWZXJzaW9uIjoiZmU1YjJjNTItNTRhYS00ODVhLThjNmQtOTJjNjIxOTE5YTM4IiwiQ2xpZW50QXBwIjoidHdpbGlnaHQiLCJVUkwiOiJodHRwczovL3BsYXllci50d2l0Y2gudHYvIn0%3D&allow_source=true&browser_family=chrome&browser_version=137.0&cdm=wv&device_model=K&enable_score=true&fast_bread=true&include_unavailable=true&lang=ar&os_name=Android&os_version=10&p=5320250&parent_domains=twitchplayer&platform=mobile_web&play_session_id=ed4bba41950d4ff2876506d7b8e73df1&player_backend=mediaplayer&player_version=1.60.0-rc.1&playlist_include_framerate=true&reassignments_supported=true&sig=51451ccbc795cb73d45004ee1380421d718cfb2d&supported_codecs=av1,h265,h264&token=%7B%22adblock%22%3Afalse%2C%22authorization%22%3A%7B%22forbidden%22%3Afalse%2C%22reason%22%3A%22%22%7D%2C%22blackout_enabled%22%3Afalse%2C%22channel%22%3A%22misk_media%22%2C%22channel_id%22%3A1345337924%2C%22chansub%22%3A%7B%22restricted_bitrates%22%3A%5B%5D%2C%22view_until%22%3A1924905600%7D%2C%22ci_gb%22%3Afalse%2C%22geoblock_reason%22%3A%22%22%2C%22device_id%22%3A%2279766ce90a3f925b%22%2C%22expires%22%3A1797073665%2C%22extended_history_allowed%22%3Afalse%2C%22game%22%3A%22%22%2C%22hide_ads%22%3Afalse%2C%22https_required%22%3Atrue%2C%22mature%22%3Afalse%2C%22notification_id%22%3Anull%2C%22partner%22%3Afalse%2C%22platform%22%3A%22mobile_web%22%2C%22player_type%22%3A%22embed%22%2C%22private%22%3A%7B%22allowed_to_view%22%3Atrue%7D%2C%22privileged%22%3Afalse%2C%22role%22%3A%22%22%2C%22server_ads%22%3Atrue%2C%22show_ads%22%3Atrue%2C%22subscriber%22%3Afalse%2C%22turbo%22%3Afalse%2C%22user_id%22%3Anull%2C%22user_ip%22%3A%222.215.117.230%22%2C%22version%22%3A3%2C%22maximum_resolution%22%3A%22FULL_HD%22%2C%22maximum_video_bitrate_kbps%22%3A12500%2C%22maximum_resolution_reasons%22%3A%7B%22QUAD_HD%22%3A%5B%22AUTHZ_NOT_LOGGED_IN%22%5D%2C%22ULTRA_HD%22%3A%5B%22AUTHZ_NOT_LOGGED_IN%22%5D%7D%2C%22maximum_video_bitrate_kbps_reasons%22%3A%5B%22AUTHZ_DISALLOWED_BITRATE%22%5D%7D&transcode_mode=cbr_v1
 
 #EXTINF:-1 tvg-id="AlAraby2.ma" tvg-logo="https://media0087.elcinema.com/tvguide/1382_1.png" ,العربي 2
 https://origin-cae-t482536.cdn.nextologies.com/63d8c759c5db83b4/25c4f89d27a79014ALA2306/playlist.m3u8
@@ -144,7 +144,7 @@ http://ar.ycncdn.online/live/077/index.m3u8
 http://ar.ycncdn.online/live/079/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="h" ,on drama
-https://vsped-fs10-d71.cdnz.quest/hls2/04/00017/bcmexnrkymo0_n/index-v1-a1.m3u8?t=HE_W_8qSjQenhR1SzIeDxwsCnJTVTx3v_-dkiz85UoA&s=1792165479&e=43200&v=1013575&i=0.0&sp=0
+
 #EXTINF:-1 tvg-id="" tvg-logo="h" ,النهار دراما مصر
 
 #EXTINF:-1 tvg-id="" tvg-logo="h" ,بانوراما دراما  مصر
@@ -183,7 +183,7 @@ https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
 #EXTINF:-1 tvg-id="MBC1.ae" tvg-logo="https://mbc-lite-strapi-s3.s3.me-south-1.amazonaws.com/svg_mbc_1_0bf58055e9.svg" ,MBC1
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8?aws.manifestfilter=video_height:144-576;video_codec:H264&video_height=144-576&video_codec=H264
 #EXTINF:-1 tvg-id="MBC 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/MBC2_Logo.svg/874px-MBC2_Logo.svg.png" ,MBC 2
-http://195.128.27.253:2095/live/4116039046/6281134156/1416344.m3u8
+http://195.128.27.253:2095/live/4116039046/6281134156/1540002.m3u8
 
 #EXTINF:-1 tvg-id="MBC 4 HD+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/MBC_4_TV_Channel_Logo.png/1200px-MBC_4_TV_Channel_Logo.png" ,MBC 4
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
@@ -198,9 +198,10 @@ http://195.128.27.253:2095/live/4116039046/6281134156/2156983.m3u8
 
 #EXTINF:-1 tvg-id="MBCDramaHD.us" tvg-logo="https://shahid.mbc.net/mediaObject/7ccc7980-2151-441f-b862-494961bcf2d9?height=auto&width=288&croppingPoint=&version=1&type=webp" ,MBC DRAMA
 https://shls-live-enc.edgenextcdn.net/out/v1/b0b3a0e6750d4408bb86d703d5feffd1/index_21.m3u8
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/b0b3a0e6750d4408bb86d703d5feffd1/index.m3u8?aws.manifestfilter=video_height:144-576;video_codec:H264&video_height=144-576&video_codec=H264
+#EXTINF:-1 tvg-id="MBCDramaHD.us",MBC DRAMA 1
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/b0b3a0e6750d4408bb86d703d5feffd1/index.m3u8
 #EXTINF:-1 tvg-id="MBCDramaPlus.ae" tvg-logo="https://media0087.elcinema.com/tvguide/1131_1.png" ,MBC DRAMA+
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/manifest/video/468p750kbps/video.m3u8
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
 #EXTINF:-1 tvg-id="MBCBollywood.ae" tvg-logo="https://mbc-lite-strapi-s3.s3.me-south-1.amazonaws.com/svg_mbc_bollywood_d2bef5e158.svg" ,MBC BOLLYWOOD
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i0.wp.com/ksalogo.com/wp-content/uploads/2025/01/MBC-Variety.png" ,MBC VARIETY Web
