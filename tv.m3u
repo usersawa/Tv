@@ -81,26 +81,30 @@ https://stream.panet.com/edge/halaTV/playlist.m3u8
 https://n-121-4.il.cdn-redge.media/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id=" tvg-logo="" ,Hala_Hala_Arabia_London
 https://stream.addresses-sat.com/Hala_London/index.m3u8
+
+#EXTINF:-1 tvg-id="0" group-title="LEBANON ÙØ¨ÙØ§Ù",Hala London
+https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.gstatic.com/youtube/img/branding/youtubeicon/2x/youtube_main_icon_2x_158x110.png" ,series
 https://raw.githubusercontent.com/usersawa/Tv/refs/heads/main/playlist.m3u 
 
 
 #EXTINF:-1 tvg-logo="https://www.crossed-flag-pins.com/animated-flag-gif/gifs/United-Arab-Emirates_240-animated-flag-gifs.gif",بينونة
-http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/328745.m3u8
+
 #EXTINF:-1 tvg-id="AbuDhabiTV.uk" tvg-logo="https://statres.cdn.mgmlcdn.com/analytics/uploads/164/5fdc89c729.png" ,الإمارات 
 
-http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/15024.m3u8
+
 #EXTINF:-1 tvg-id="AbuDhabiTV.uk" tvg-logo="https://statres.cdn.mgmlcdn.com/analytics/uploads/164/5fdc89c729.png" ,أبوظبي
-http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/15023.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://statres.cdn.mgmlcdn.com/analytics/uploads/164/5fdc89e570.png" ,الإمارات
-http://sts.mydroon.com:80/9127491274/QDXDbuLzFDYaYbD/69260
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/164/5e3ad6a88b.png",test
 
 
 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://" ,Sama Dubai +
-http://sts.mydroon.com:80/9127491274/QDXDbuLzFDYaYbD/77792
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://" ,دبي
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://" ,Dubai tv
@@ -154,13 +158,13 @@ http://ar.ycncdn.online/live/079/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="h" ,cbc drama مصر
 
 #EXTINF:-1 tvg-id="" tvg-logo="h" ,الرابعة افلام عراق
-http://sts.mydroon.com:80/9127491274/QDXDbuLzFDYaYbD/239252
+
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/164/5e4c03ef4b.png" ,ياس
 #EXTINF:-1 tvg-id="" tvg-logo="https://" ,ZEE tv
 https://www.giniko.com/xml/secure/plist.php?ch=551
 #EXTINF:-1 tvg-id="" tvg-logo="https://wasmenia.com/_next/image?url=https%3A%2F%2Fstrapi.wasmenia.com%2Fuploads%2FAD_Media_03_4fbe4e1cda.svg&w=828&q=75" ,بينونة
-http://sts.mydroon.com:80/9127491274/QDXDbuLzFDYaYbD/69258
+
 #EXTINF:-1 tvg-id="Dubai.il" tvg-logo="https://www.dmi.gov.ae/content/dam/corporate/icons/DubaiTV.png" ,دبي
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.dmi.gov.ae/content/dam/corporate/icons/Sama.png" ,سما دبي
@@ -177,7 +181,7 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-usa/fdac3a4fc0473f1f56e
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/MBC2_Logo.svg/874px-MBC2_Logo.svg.png" ,MBC 2
 http://185.9.2.18/chid_375/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://iconape.com/wp-content/files/ur/20647/png/mbc2-01.png" ,MBC 2HD
-http://sts.mydroon.com:80/9127491274/QDXDbuLzFDYaYbD/239702
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://shahid.mbc.net/mediaObject/06e1a853-795b-4b01-b1fd-baed5df7969c?height=auto&width=288&croppingPoint=&version=1&type=webp" ,Aflam
 https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
 #EXTINF:-1 tvg-id="MBC1.ae" tvg-logo="https://mbc-lite-strapi-s3.s3.me-south-1.amazonaws.com/svg_mbc_1_0bf58055e9.svg" ,MBC1
