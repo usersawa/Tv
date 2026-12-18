@@ -11,7 +11,7 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62
 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://ltv.com.lb/static/media/LTV-logo_Approved04-1-1536x1411.d7ea77f48eb8047fe322.png" ,Lana لـــنـــا
-https://cdn.streamlane.tv/hls/ltv/master.m3u8
+http://cdn.streamlane.tv/hls/ltv/master.m3u8
 
 
 
@@ -36,7 +36,7 @@ https://m.youtube.com/@AlekhbariahSY/live
 
 
 #EXTINF:-0 tvg-id=""tvg-logo="https://x.com/anasooria/photo" ,ANA SYRIA TV
-http://a.norzro.cfd/live/8667593288/2505245402/850650.m3u8
+https://bac12.backendcloud.cyou/miranorm/rnjvkgnahmfh/index.html
 
 #EXTINF:-1 tvg-id="" tvg-name="SY| SYRIA SATELLITE TV" tvg-logo="https://halabtodaytv.net/wp-content/uploads/2021/01/logo-موقع.png" group-title="ARABIC | OTT",SY| حلب اليومTV
 https://mn-nl.mncdn.com/halabtoday/livestream/chunklist_w428199409.m3u8
@@ -47,7 +47,7 @@ https://www.elahmad.com/tv/alikhbariya-syria.php
 #EXTINF:-1 tvg-id="" tvg-logo="https://b1681013.smushcdn.com/1681013/wp-content/uploads/2025/10/cropped-cropped-logo-1-300x300.png" ,قناة اليوم 
 https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/071/radio-damascus-rdyw-dmshq.1bc8e9dc.png" ,Damascus tv
-https://usher.ttvnw.net/api/channel/hls/misk_media.m3u8?acmb=eyJBcHBWZXJzaW9uIjoiZmU1YjJjNTItNTRhYS00ODVhLThjNmQtOTJjNjIxOTE5YTM4IiwiQ2xpZW50QXBwIjoidHdpbGlnaHQiLCJVUkwiOiJodHRwczovL3BsYXllci50d2l0Y2gudHYvIn0%3D&allow_source=true&browser_family=chrome&browser_version=137.0&cdm=wv&device_model=K&enable_score=true&fast_bread=true&include_unavailable=true&lang=ar&os_name=Android&os_version=10&p=5320250&parent_domains=twitchplayer&platform=mobile_web&play_session_id=ed4bba41950d4ff2876506d7b8e73df1&player_backend=mediaplayer&player_version=1.60.0-rc.1&playlist_include_framerate=true&reassignments_supported=true&sig=51451ccbc795cb73d45004ee1380421d718cfb2d&supported_codecs=av1,h265,h264&token=%7B%22adblock%22%3Afalse%2C%22authorization%22%3A%7B%22forbidden%22%3Afalse%2C%22reason%22%3A%22%22%7D%2C%22blackout_enabled%22%3Afalse%2C%22channel%22%3A%22misk_media%22%2C%22channel_id%22%3A1345337924%2C%22chansub%22%3A%7B%22restricted_bitrates%22%3A%5B%5D%2C%22view_until%22%3A1924905600%7D%2C%22ci_gb%22%3Afalse%2C%22geoblock_reason%22%3A%22%22%2C%22device_id%22%3A%2279766ce90a3f925b%22%2C%22expires%22%3A1797073665%2C%22extended_history_allowed%22%3Afalse%2C%22game%22%3A%22%22%2C%22hide_ads%22%3Afalse%2C%22https_required%22%3Atrue%2C%22mature%22%3Afalse%2C%22notification_id%22%3Anull%2C%22partner%22%3Afalse%2C%22platform%22%3A%22mobile_web%22%2C%22player_type%22%3A%22embed%22%2C%22private%22%3A%7B%22allowed_to_view%22%3Atrue%7D%2C%22privileged%22%3Afalse%2C%22role%22%3A%22%22%2C%22server_ads%22%3Atrue%2C%22show_ads%22%3Atrue%2C%22subscriber%22%3Afalse%2C%22turbo%22%3Afalse%2C%22user_id%22%3Anull%2C%22user_ip%22%3A%222.215.117.230%22%2C%22version%22%3A3%2C%22maximum_resolution%22%3A%22FULL_HD%22%2C%22maximum_video_bitrate_kbps%22%3A12500%2C%22maximum_resolution_reasons%22%3A%7B%22QUAD_HD%22%3A%5B%22AUTHZ_NOT_LOGGED_IN%22%5D%2C%22ULTRA_HD%22%3A%5B%22AUTHZ_NOT_LOGGED_IN%22%5D%7D%2C%22maximum_video_bitrate_kbps_reasons%22%3A%5B%22AUTHZ_DISALLOWED_BITRATE%22%5D%7D&transcode_mode=cbr_v1
+
 
 #EXTINF:-1 tvg-id="AlAraby2.ma" tvg-logo="https://media0087.elcinema.com/tvguide/1382_1.png" ,العربي 2
 https://origin-cae-t482536.cdn.nextologies.com/63d8c759c5db83b4/25c4f89d27a79014ALA2306/playlist.m3u8
@@ -80,7 +80,7 @@ https://stream.panet.com/edge/halaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/10/%D8%B4%D8%B9%D8%A7%D8%B1_%D9%82%D9%86%D8%A7%D8%A9_%D9%85%D9%83%D8%A7%D9%86.png" ,مكان Tv
 https://n-121-4.il.cdn-redge.media/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id=" tvg-logo="" ,Hala_Hala_Arabia_London
-https://stream.addresses-sat.com/Hala_London/index.m3u8
+http://stream.addresses-sat.com/Hala_London/index.m3u8
 
 #EXTINF:-1 tvg-id="0" group-title="LEBANON ÙØ¨ÙØ§Ù",Hala London
 https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8
@@ -90,6 +90,7 @@ https://raw.githubusercontent.com/usersawa/Tv/refs/heads/main/playlist.m3u
 
 
 #EXTINF:-1 tvg-logo="https://www.crossed-flag-pins.com/animated-flag-gif/gifs/United-Arab-Emirates_240-animated-flag-gifs.gif",بينونة
+https://clo11.cloudapidatahostingservices.shop/adashnorm2/gizhbetkkwas/index.html
 
 #EXTINF:-1 tvg-id="AbuDhabiTV.uk" tvg-logo="https://statres.cdn.mgmlcdn.com/analytics/uploads/164/5fdc89c729.png" ,الإمارات 
 
@@ -140,6 +141,9 @@ https://www.giniko.com/xml/secure/plist.php?ch=1075
 #EXTINF:-1 tvg-id="" tvg-logo="http://tv.alfajertv.com/assets/images/logo.png" ,fajer1
 #EXTVLCOPT:http-referrer=https://tv.alfajertv.com
 https://tv.alfajertv.com/ch1
+#EXTINF:-1 tvg-id="" tvg-logo="http://tv.alfajertv.com/assets/images/logo.png" ,Fajer Online
+https://wil11.wildvelvets.shop/adashnorm3/islhqyjtavyz/index.html
+
 #EXTINF:-1 tvg-id="" tvg-logo="#" ,Bein movie 1
 http://ar.ycncdn.online/live/076/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="#" ,bein movie action
@@ -158,7 +162,7 @@ http://ar.ycncdn.online/live/079/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="h" ,cbc drama مصر
 
 #EXTINF:-1 tvg-id="" tvg-logo="h" ,الرابعة افلام عراق
-
+https://zoo11.zoomrocket.shop/fk/slzmallomier/index.html
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://admango.cdn.mangomolo.com/analytics/uploads/164/5e4c03ef4b.png" ,ياس
 #EXTINF:-1 tvg-id="" tvg-logo="https://" ,ZEE tv
@@ -168,7 +172,7 @@ https://www.giniko.com/xml/secure/plist.php?ch=551
 #EXTINF:-1 tvg-id="Dubai.il" tvg-logo="https://www.dmi.gov.ae/content/dam/corporate/icons/DubaiTV.png" ,دبي
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.dmi.gov.ae/content/dam/corporate/icons/Sama.png" ,سما دبي
-
+https://clo11.cloudapidatahostingservices.shop/adashnorm2/ehaodgucgpzu/index.html
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.dmi.gov.ae/content/dam/corporate/icons/Dubai-zaman.png" ,دبي زمان
 
 #EXTINF:-1 tvg-id="DubaiOne.ae" tvg-logo="https://www.dmi.gov.ae/content/dam/corporate/icons/Dubaione-Logo-DMI.png" ,دبي وان
@@ -209,7 +213,7 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f
 #EXTINF:-1 tvg-id="MBCBollywood.ae" tvg-logo="https://mbc-lite-strapi-s3.s3.me-south-1.amazonaws.com/svg_mbc_bollywood_d2bef5e158.svg" ,MBC BOLLYWOOD
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i0.wp.com/ksalogo.com/wp-content/uploads/2025/01/MBC-Variety.png" ,MBC VARIETY Web
-https://www.elahmad.com/tv/mobiletv/glarb.php?id=mbc_variety
+https://ech12.echocobble.shop/miranorm2/uiplltvupwuh/index.html
 #EXTINF:-1 tvg-id="" tvg-logo="https://mbc-lite-strapi-s3.s3.me-south-1.amazonaws.com/svg_mbc_iraq_716ec2b8be.svg" ,MBC IRAQ 
 
 
@@ -225,6 +229,21 @@ https://ml-pull-hwc.myco.io/MixONE/hls/index.m3u8
 https://ml-pull-hwc.myco.io/MixBelAraby/hls/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://media0087.elcinema.com/tvguide/1371_1.png" ,MixTV
 https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="",osn ACTION
+https://cen11.centerspeedai.cfd/nextprem/dicwlysqdntq/index.html
+
+#EXTINF:-1 tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_osn_movies_first.png",osn Premiere
+https://fas11.fastaicenter.cyou/nextprem/wxkcyldrssye/index.html
+
+#EXTINF:-1 tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_osn_movies.png",osn Hollywood
+https://fas11.fastaicenter.cyou/nextprem/faksstxhkglu/index.html
+
+#EXTINF:-1 tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_osn_movies_disney.png",Osn Family
+https://cen11.centerspeedai.cfd/nextprem/gtbniimmlqof/index.html
+
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQGhpRrNcjX4Tjmsw5k6q36n8qSYtPHThCV5SunbrGAYfhyO_n9kRBoToTTeA5ZJCHfUy72W1WHNgbWwpxMGXT2TRq8V10S99Z6GsHiihEbNjUeHbuizrOf3b0MFMMszqcbJSDB5BvxRpC/s200/M-Net+Action+logo+Oct+2010.jpg" ,Movies_Action
 https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
@@ -373,7 +392,7 @@ https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
 http://mkstream.servehttp.com:1940/AmouYazid/ay1/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/Rotana_Kids.png" ,Rotana Kids
-https://cdn1.iptvcdn.tv/mcnc/ROTANA_KIDS/chunks.m3u8?token=demo
+https://bac12.backendcloud.cyou/miranorm/rhknkpzzolip/index.html
 
 
 #EXTINF:-1 tvg-id="" tvg-logo="" ,Tom and Jerry Tv
@@ -389,13 +408,35 @@ https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.alaan.tv/wp-content/themes/alaan-child-tv/assets/img/logo.png" ,الآن 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://aldafrah.ae/wp-content/uploads/2022/08/adf-logo.png" ,الظّفرة
-http://iptv-premium-ott.com:8789/BSM73928/OSF19372/22969
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.fujairahtv.ae/images/menu-logo.png" ,الفجيرة
-https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://qanawat.taghtia.com/assets/channels/ajman-tv.png" ,عجمان
 https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.alshallalchannel.com/wp-content/uploads/2021/01/Alshallal.tv_.jpg" ,الشّلاّل
 https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="",Qna2
+https://ech12.echocobble.shop/miranorm2/mjeabierzwup/index.html
+
+#EXTINF:-1 tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_artaflam1.png",Art 1
+https://cen11.centerspeedai.cfd/nextprem/oennamjrmhho/index.html
+
+#EXTINF:-1 tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_artaflam2.png",Art 2
+https://cen11.centerspeedai.cfd/nextprem/wqqfdwvxaaba/index.html
+
+#EXTINF:-1 tvg-logo="",alwan 1
+https://wil11.wildvelvets.shop/adashnorm3/vjilghnypkjg/index.html
+
+#EXTINF:-1 tvg-logo="",alwan 2
+https://wil11.wildplums.shop/adashnorm3/jnvqdwojtucm/index.html
+
+#EXTINF:-1 tvg-logo="",alwan Musalslat
+https://wil11.wildvelvets.shop/adashnorm3/anyzbqumilty/index.html
+
+
 
 #EXTINF:-1 tvg-id="RotanaKhalijia.sa" tvg-logo="https://rotana.net/logos/khaleejiya.png" ,روتانا خليجية
 http://185.9.2.18/chid_285/index.m3u8
