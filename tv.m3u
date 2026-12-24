@@ -20,7 +20,7 @@ https://svs.itworkscdn.net/syriatvlive/syriatv.smil/syriatvpublish/syriatv_sourc
 #EXTINF:-1 tvg-id="" tvg-logo="https://media0087.elcinema.com/tvguide/1398_1.png" ,الثانية
 https://live.kwikmotion.com/syriatv02live/syriatv02.smil/syriatv02publish/syriatv02_source/chunks.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://" ,MBC 2HD 
-http://app.eafc27.click:80/live/Bajda-soufiane/a4cWndESbD/109.ts
+http://app.eafc27.click:80/live/Bajda-soufiane/a4cWndESbD/109.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://tv.syriaone.tv/SyriaONETVB.png" ,قناة Syriaone
 
 #EXTINF:-0 tvg-id="" tvg-logo="https://prime1tv.com/wp-content/uploads/2025/09/1-400x197.png" ,قناة برايم 
@@ -265,44 +265,7 @@ http://psn.bizertybizerty.dad/live/8465789465/g1w5hat/5973.m3u8
 #EXTINF:-1,Channel one movies195303
 http://psn.bizertybizerty.dad/live/Bajda-soufiane/a4cWndESbD/195303.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://" ,الصفوة
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://" ,يا هلا افلام
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://" ,Art cinema 
-
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://" ,Osn Family
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://" ,Osn one
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://" ,Osn Kids 
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://" ,Osn action 
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://" ,Osn comedy
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://" ,Osn Hollywood
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://" ,Star movie
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://" ,Star World
-
-
-
-#EXTINF:-1 tvg-id="" tvg-logo="h" ,Osn movie
-
-#EXTINF:-1 tvg-id="" tvg-logo="h" ,Osn first move
-
-#EXTINF:-1 tvg-id="" tvg-logo="h" ,move Premiere
-
-#EXTINF:-1 tvg-id="" tvg-logo="h" , osn مسلسلات 
-
-#EXTINF:-1 tvg-id="" tvg-logo="h" ,mbc ch
-
-#EXTINF:-1 tvg-id="" tvg-logo="h" ,Bien Premiere
-
-#EXTINF:-1 tvg-id="" tvg-logo="h" ,bein movie
 #EXTINF:-1 tvg-id="" tvg-logo="https://" ,stc family 
 http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/409587.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://" ,stc cinema 
@@ -417,23 +380,21 @@ https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="",Qna2
-https://ech12.echocobble.shop/miranorm2/mjeabierzwup/index.html
+#EXTINF:-1 tvg-id="" tvg-logo="https://" ,الصفوة
+http://mag.diamondtv.top/live/pG9TMenC/bFA58Gh/390227.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="h" ,مسلسلات ٢
+http://mag.diamondtv.top/live/pG9TMenC/bFA58Gh/390222.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="h" ,مسلسلات ١
+http://mag.diamondtv.top/live/pG9TMenC/bFA58Gh/390223.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="h" ,هوليوود
+http://mag.diamondtv.top/live/pG9TMenC/bFA58Gh/390218.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="h" ,yes
+http://mag.diamondtv.top/live/pG9TMenC/bFA58Gh/371737.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="h" ,إلامارات
+http://mag.diamondtv.top/live/pG9TMenC/bFA58Gh/20830.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="h" ,بينونة
+http://mag.diamondtv.top/live/pG9TMenC/bFA58Gh/20828.m3u8
 
-#EXTINF:-1 tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_artaflam1.png",Art 1
-https://cen11.centerspeedai.cfd/nextprem/oennamjrmhho/index.html
-
-#EXTINF:-1 tvg-logo="http://logo.twoapistack.work/img/channels/live_tv_artaflam2.png",Art 2
-https://cen11.centerspeedai.cfd/nextprem/wqqfdwvxaaba/index.html
-
-#EXTINF:-1 tvg-logo="",alwan 1
-https://wil11.wildvelvets.shop/adashnorm3/vjilghnypkjg/index.html
-
-#EXTINF:-1 tvg-logo="",alwan 2
-https://wil11.wildplums.shop/adashnorm3/jnvqdwojtucm/index.html
-
-#EXTINF:-1 tvg-logo="",alwan Musalslat
-https://wil11.wildvelvets.shop/adashnorm3/anyzbqumilty/index.html
 
 
 
