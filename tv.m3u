@@ -347,7 +347,7 @@ https://fast.spacetoongo.com/channels/32f56574-6af3-4fc9-a59d-7dfec23eca0a/maste
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f7/Majid_2020.png" ,ماجد
-http://sts.mydroon.com:80/9127491274/QDXDbuLzFDYaYbD/69259
+http://185.149.233.70:49080/hls/643881c5abb743f6d245930df6e90bfc/271382_714.ts
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/sa/spacetoon.png" ,SPACETOON
 #EXTVLCOPT:http-referrer=https://spacetoon.com
